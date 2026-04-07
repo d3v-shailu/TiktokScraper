@@ -1,0 +1,19 @@
+# TikTok Automation Dependencies
+
+# Core
+asyncio-throttle>=1.0.2
+
+# Playwright for browser automation
+playwright>=1.40.0
+
+# HTTP client
+aiohttp>=3.9.0
+aiofiles>=23.2.1
+
+# Google APIs
+google-api-python-client>=2.111.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.2.0
+
+# Utilities
+python-dotenv>=1.0.0
